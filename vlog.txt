@@ -1,0 +1,400 @@
+09:36:29 #19316 run 46128091452.1: exit 0 merged by git
+09:36:30 #2467 run b2467-a4c6403d3fc5.3: exit 0 already on main
+09:36:31 #2433 run b2433-6639d3ae88cd.3: exit 0 already on main
+09:36:32 #2909 run b2909-5f560b6260cf.3: exit 0 
+09:36:32 #3011 run b3011-906a7d6f6b28.3: exit 0 
+09:36:32 #2938 run b2938-4c6020b91110.3: exit 0 
+09:36:33 #2840 run b2840-58f3acf7f11a.3: exit 0 
+09:36:33 #3080 run b3080-28ae80e8ce51.3: exit 0 
+09:36:33 #2977 run b2977-2c0240974d05.3: exit 0 
+09:36:33 #3034 run b3034-c7a9a64c1935.3: exit 0 
+09:36:33 #3022 run b3022-e4aeb47dfd55.3: exit 0 
+09:36:33 #3161 run b3161-864a61e12a01.3: exit 0 
+09:36:33 #2914 run b2914-a0343b1fead9.3: exit 0 
+09:36:34 #3203 run b3203-e41478345533.3: exit 0 
+09:36:35 #2955 run b2955-11a6f7a03d3a.3: exit 0 
+09:36:35 #3478 run b3478-9de7a25be7bb.3: exit 0 
+09:36:35 #3342 run b3342-0073ff2d25c2.3: exit 0 
+09:36:37 #3324 run b3324-dc48f9c27aad.3: exit 0 
+09:36:37 #3171 run b3171-cd0f9b8ca568.3: exit 0 
+09:36:38 #3693 run b3693-84299bf0421c.3: exit 0 
+09:36:39 #3647 run b3647-6523cf1592ff.3: exit 0 
+09:36:39 #3916 run b3916-e78a0e5c227a.3: exit 0 
+09:36:40 #2426 run b2426-516383ffa17e.3: exit 0 merged by git
+09:36:41 #4294 run b4294-cd5e75ac63c6.3: exit 0 
+09:36:41 #3931 run b3931-38a642f90d5e.3: exit 0 
+09:36:43 run 46130967215.1 (oeis-a384318): no artifact after 3 tries, left to the batch checker
+09:36:43 run 46130788680.1 (oeis-a384350): no artifact after 3 tries, left to the batch checker
+09:36:45 #2596 run b2596-eb5e72352d04.3: exit 0 merged by git
+09:36:46 #2862 run b2862-010a3ba3efc2.3: exit 0 already on main
+09:36:47 #3058 run b3058-d118e9a56a4b.3: exit 0 already on main
+09:36:51 #19321 run 46104804643.1: exit 0 already on main
+09:36:57 #19320 run 46104795280.1: exit 0 merged by git
+09:37:05 #19323 run 46104806495.1: exit 0 merged by git
+09:37:06 #19327 run 46129167221.1: exit 0 merged by git
+09:37:06 #19324 run 46104809208.1: exit 0 merged by git
+09:37:06 #19325 run 46104809607.1: exit 0 merged by git
+09:37:06 #19322 run 46104805670.1: exit 0 merged by git
+09:37:06 #4517 run b4517-8a93925d4886.3: exit 0 merged by git
+09:37:06 #4449 run b4449-b26be2dd1f61.3: exit 0 merged by git
+09:37:06 #19328 run 46104826391.1: exit 0 merged by git
+09:37:06 #19326 run 46104821322.1: exit 0 merged by git
+09:37:06 #19319 run 46104793094.1: exit 0 merged by git
+09:37:06 #19318 run 46104792238.1: exit 0 merged by git
+09:37:06 #19334 run 46104882045.1: exit 0 merged by git
+09:37:06 #10104 run b10104-a7bdf70da48e.3: exit 0 merged by git
+09:37:14 #19336 run 46104893348.1: exit 0 merged by git
+09:37:14 #19335 run 46104957975.1: exit 0 merged by git
+09:37:14 #10386 run 46131039800.1: exit 0 merged by git
+09:37:14 #19330 run 46104849366.1: exit 0 merged by git
+09:37:14 #19333 run 46104876658.1: exit 0 merged by git
+09:37:15 #19329 run 46104837405.1: exit 0 merged by git
+09:37:19 #19343 run 46104920807.1: exit 0 merged by git
+09:37:19 #19344 run 46104922098.1: exit 0 merged by git
+09:37:20 #19345 run 46104927164.1: exit 0 merged by git
+09:37:20 #19346 run 46104939524.1: exit 0 merged by git
+09:37:23 #19347 run 46104940307.1: exit 0 merged by git
+09:37:26 #19348 run 46104945848.1: exit 0 merged by git
+09:37:30 #19350 run 46104953741.1: exit 0 merged by git
+09:37:30 #19351 run 46104956837.1: exit 0 merged by git
+09:37:34 #19352 run 46104957858.1: exit 0 merged by git
+09:37:37 #19353 run 46104958366.1: exit 0 merged by git
+09:37:40 #19354 run 46109111346.1: exit 0 merged by git
+09:37:43 #19355 run 46104959221.1: exit 0 merged by git
+09:37:46 #19357 run 46104962792.1: exit 0 merged by git
+09:37:49 #19358 run 46104967447.1: exit 0 merged by git
+09:37:52 #19360 run 46104973464.1: exit 0 merged by git
+09:37:55 #19361 run 46104978823.1: exit 0 merged by git
+09:37:58 #19362 run 46104979252.1: exit 0 merged by git
+09:38:01 #19363 run 46104983566.1: exit 0 merged by git
+09:38:08 #19366 run 46104988878.1: exit 0 merged by git
+09:38:08 #19365 run 46104989759.1: exit 0 merged by git
+09:38:16 #19369 run 46104994260.1: exit 0 merged by git
+09:38:16 #19368 run 46104992252.1: exit 0 merged by git
+09:38:26 #19373 run 46105006578.1: exit 0 merged by git
+09:38:26 #19370 run 46109068459.1: exit 0 merged by git
+09:38:26 #19371 run 46105000784.1: exit 0 merged by git
+09:38:26 #19367 run 46104990887.1: exit 0 merged by git
+09:38:26 #19372 run 46105005011.1: exit 0 merged by git
+09:38:53 #19384 run 46105041842.1: exit 0 merged by git
+09:38:53 #19379 run 46105029169.1: exit 0 merged by git
+09:38:53 #19377 run 46105016045.1: exit 0 merged by git
+09:38:53 #19376 run 46105012154.1: exit 0 merged by git
+09:38:53 #19391 run 46105072442.1: exit 0 merged by git
+09:38:53 #19382 run 46105033899.1: exit 0 merged by git
+09:38:53 #19398 run 46105099400.1: exit 0 merged by git
+09:38:53 #19381 run 46105032372.1: exit 0 merged by git
+09:38:53 #19395 run 46105085563.1: exit 0 merged by git
+09:38:53 #19386 run 46105045786.1: exit 0 merged by git
+09:38:53 #19388 run 46105048931.1: exit 0 merged by git
+09:38:53 #19383 run 46105039728.1: exit 0 merged by git
+09:38:53 #19401 run 46105104265.1: exit 0 merged by git
+09:38:53 #19387 run 46105049085.1: exit 0 merged by git
+09:38:53 #19378 run 46105022335.1: exit 0 merged by git
+09:38:53 #19375 run 46105011040.1: exit 0 merged by git
+09:38:53 #19399 run 46105099093.1: exit 0 merged by git
+09:38:53 #19403 run 46105116292.1: exit 0 merged by git
+09:38:53 #19406 run 46105138822.1: exit 0 merged by git
+09:38:53 #19385 run 46105044220.1: exit 0 merged by git
+09:38:53 #19390 run 46105069023.1: exit 0 merged by git
+09:38:53 #19393 run 46105082625.1: exit 0 merged by git
+09:38:54 #19394 run 46105083089.1: exit 0 merged by git
+09:38:54 #19408 run 46105158120.1: exit 0 merged by git
+09:39:07 #19409 run 46105162625.1: exit 0 merged by git
+09:39:11 #19410 run 46105163596.1: exit 0 merged by git
+09:39:15 #19411 run 46105168707.1: exit 0 merged by git
+09:39:19 #19412 run 46105168652.1: exit 0 merged by git
+09:39:19 #19413 run 46105168313.1: exit 0 merged by git
+09:39:24 #19414 run 46105169076.1: exit 0 merged by git
+09:39:29 #19417 run 46105194466.1: exit 0 merged by git
+09:39:29 #19416 run 46105193009.1: exit 0 merged by git
+09:39:33 #19419 run 46105220834.1: exit 0 merged by git
+09:39:33 #19418 run 46105205982.1: exit 0 already on main
+09:39:37 #19421 run 46105231883.1: exit 0 merged by git
+09:39:37 #19420 run 46105229984.1: exit 0 merged by git
+09:39:41 #19422 run 46105233658.1: exit 0 merged by git
+09:39:44 #19423 run 46105246074.1: exit 0 merged by git
+09:39:47 #19424 run 46105251884.1: exit 0 merged by git
+09:39:51 #19425 run b19425-aadf5de5c298.3: exit 0 merged by git
+09:39:54 #19426 run 46105265505.1: exit 0 merged by git
+09:39:58 #19427 run 46105278273.1: exit 0 merged by git
+09:39:59 #19425 run 46128100271.1: exit 0 already on main
+09:40:01 #19428 run 46105279234.1: exit 0 merged by git
+09:40:05 #19429 run 46105279453.1: exit 0 merged by git
+09:40:07 #25057 run 46131431208.1: exit 0 
+09:40:09 #19430 run 46105280513.1: exit 0 merged by git
+09:40:09 #25000 run 46131263096.1: exit 0 REJECTED
+09:40:15 #19431 run 46105282522.1: exit 0 merged by git
+09:40:16 #24978 run 46131184242.1: exit 0 REJECTED
+09:40:16 #24974 run 46131147058.1: exit 0 REJECTED
+09:40:17 #24986 run 46131220214.1: exit 0 
+09:40:18 #24991 run 46131237709.1: exit 0 REJECTED
+09:40:18 #24981 run 46131203633.1: exit 0 REJECTED
+09:40:21 #8932 run 46131207015.1: exit 0 merged by git
+09:40:26 #19450 run 46105409023.1: exit 0 
+09:40:29 #14697 run 46131318604.1: exit 0 merged by git
+09:40:29 #14794 run 46131335830.1: exit 0 merged by git
+09:40:29 #19434 run 46105310785.1: exit 0 merged by git
+09:40:29 #14777 run 46131329610.1: exit 0 merged by git
+09:40:29 #14719 run 46131325518.1: exit 0 merged by git
+09:40:29 #14630 run 46131311989.1: exit 0 merged by git
+09:40:29 #14286 run 46131289864.1: exit 0 merged by git
+09:40:29 #14516 run 46131303111.1: exit 0 merged by git
+09:40:29 #14212 run 46131295576.1: exit 0 merged by git
+09:40:30 #8366 run 46128924847.1: exit 0 merged by git
+09:40:32 #2311 run b2311-9996c1e10fef.3: exit 0 
+09:40:34 #2465 run b2465-8fc02e587423.3: exit 0 
+09:40:34 #2454 run b2454-afdef3b997cc.3: exit 0 
+09:40:35 #2565 run b2565-aeef265c6ad8.3: exit 0 
+09:40:35 #2616 run b2616-470885f27b9c.3: exit 0 
+09:40:35 #2598 run b2598-2d50129f203d.3: exit 0 
+09:40:35 #2532 run b2532-37b8292a706a.3: exit 0 
+09:40:35 #2579 run b2579-b3454346a3f3.3: exit 0 
+09:40:35 #2618 run b2618-8f4e018daa2c.3: exit 0 
+09:40:35 #2330 run b2330-6330869d3c71.3: exit 0 
+09:40:35 #2564 run b2564-54d7ee08cd7b.3: exit 0 
+09:40:39 #2725 run b2725-cd9ca242ee84.3: exit 0 
+09:40:40 #2665 run b2665-79706866cd4e.3: exit 0 
+09:40:40 #2664 run b2664-fc2814c511ae.3: exit 0 
+09:40:41 #2771 run b2771-f2d378f642d5.3: exit 0 
+09:40:41 #19437 run 46105335850.1: exit 0 merged by git
+09:40:41 #2718 run b2718-201914aa2ab5.3: exit 0 
+09:40:41 #19435 run 46105321299.1: exit 0 merged by git
+09:40:41 #19443 run 46105372210.1: exit 0 merged by git
+09:40:41 #19438 run 46105337578.1: exit 0 merged by git
+09:40:42 #19442 run 46105370086.1: exit 0 merged by git
+09:40:42 #19446 run 46105388849.1: exit 0 merged by git
+09:40:42 #19439 run 46105340413.1: exit 0 merged by git
+09:40:42 #19448 run 46105389857.1: exit 0 merged by git
+09:40:42 #19451 run 46105429682.1: exit 0 merged by git
+09:40:42 #19449 run 46105402902.1: exit 0 merged by git
+09:40:42 #19436 run 46105325256.1: exit 0 merged by git
+09:40:42 #2811 run b2811-a03b6c14435d.3: exit 0 
+09:40:42 #19432 run 46105282931.1: exit 0 merged by git
+09:40:42 #19433 run 46105301410.1: exit 0 merged by git
+09:40:44 #2755 run b2755-a410b994aa37.3: exit 0 
+09:40:45 #2824 run b2824-fa3acb2f1ed9.3: exit 0 
+09:40:50 #2938 run b2938-4c6020b91110.3: exit 0 
+09:40:50 #2975 run b2975-0f19140e8b0f.3: exit 0 
+09:40:50 #2621 run b2621-0ac485578fe8.3: exit 0 already on main
+09:40:50 #2829 run b2829-20fe19c61e59.3: exit 0 
+09:40:50 #2909 run b2909-5f560b6260cf.3: exit 0 
+09:40:50 #3034 run b3034-c7a9a64c1935.3: exit 0 
+09:40:50 #2890 run b2890-38aa80b955d2.3: exit 0 
+09:40:51 #2977 run b2977-2c0240974d05.3: exit 0 
+09:40:51 #2889 run b2889-fdc9df83330b.3: exit 0 
+09:40:51 #3033 run b3033-3bb610b5e1ff.3: exit 0 
+09:40:51 #3011 run b3011-906a7d6f6b28.3: exit 0 
+09:40:51 #2914 run b2914-a0343b1fead9.3: exit 0 
+09:40:51 #3022 run b3022-e4aeb47dfd55.3: exit 0 
+09:40:52 #2955 run b2955-11a6f7a03d3a.3: exit 0 
+09:40:54 #2623 run b2623-b70b339ec193.3: exit 0 merged by git
+09:41:00 #3095 run b3095-796995a5528b.3: exit 0 
+09:41:00 #3080 run b3080-28ae80e8ce51.3: exit 0 
+09:41:00 #3138 run b3138-0008b12e4a73.3: exit 0 
+09:41:00 #3161 run b3161-864a61e12a01.3: exit 0 
+09:41:01 #3113 run b3113-6a55dd2e4614.3: exit 0 
+09:41:02 #3184 run b3184-6bc557e51e12.3: exit 0 
+09:41:02 #3171 run b3171-cd0f9b8ca568.3: exit 0 
+09:41:05 #2723 run b2723-85beccad192b.3: exit 0 merged by git
+09:41:05 #2732 run b2732-7176a8452e20.3: exit 0 merged by git
+09:41:08 #3203 run b3203-e41478345533.3: exit 0 
+09:41:09 #3206 run b3206-b8fb9412bc6e.3: exit 0 
+09:41:11 #2834 run b2834-0b4cf4ffcf6f.3: exit 0 merged by git
+09:41:11 #2979 run b2979-ed3a63a3b8a5.3: exit 0 merged by git
+09:41:11 #2959 run b2959-bb9a657cc313.3: exit 0 merged by git
+09:41:11 #3070 run b3070-e55f570e57f6.3: exit 0 merged by git
+09:41:11 #2828 run b2828-af6e4848a3f7.3: exit 0 merged by git
+09:41:12 #3217 run b3217-446cd6e97acc.3: exit 0 
+09:41:16 #3165 run b3165-88d1da968075.3: exit 0 merged by git
+09:41:16 #3166 run b3166-ce4910413951.3: exit 0 merged by git
+09:41:16 #3127 run b3127-ba2151892fd0.3: exit 0 merged by git
+09:41:16 #3090 run b3090-cc7968241f1b.3: exit 0 merged by git
+09:41:16 #3103 run b3103-7709fb95915d.3: exit 0 merged by git
+09:41:16 #3072 run b3072-d502b45a05e1.3: exit 0 merged by git
+09:41:16 #3079 run b3079-9f0203634577.3: exit 0 merged by git
+09:41:16 #3089 run b3089-bf94b3383c77.3: exit 0 merged by git
+09:41:16 #3093 run b3093-e72b0e1ffb49.3: exit 0 already on main
+09:41:18 #3229 run b3229-7517a00935ab.3: exit 0 
+09:41:22 #3280 run b3280-8c83fd858cc2.3: exit 0 
+09:41:25 #3251 run b3251-6600d503b6f0.3: exit 0 already on main
+09:41:30 #3324 run b3324-dc48f9c27aad.3: exit 0 
+09:41:30 #3342 run b3342-0073ff2d25c2.3: exit 0 
+09:41:33 #3318 run b3318-f90c281ccfab.3: exit 0 merged by git
+09:41:35 #3362 run b3362-6369124b8a8f.3: exit 0 
+09:41:40 #3383 run b3383-b2ac4ffd739a.3: exit 0 
+09:41:41 #3353 run b3353-dc2f403a52c0.3: exit 0 merged by git
+09:41:43 #3451 run b3451-9409c3cc89d6.3: exit 0 
+09:41:46 #3456 run b3456-4b22472ffc80.3: exit 0 
+09:41:49 #3390 run b3390-8057b6fc4890.3: exit 0 merged by git
+09:41:50 #3478 run b3478-9de7a25be7bb.3: exit 0 
+09:41:59 #3597 run b3597-39ca11303823.3: exit 0 
+09:42:00 #3647 run b3647-6523cf1592ff.3: exit 0 
+09:42:00 #3496 run b3496-0871b788cf0b.3: exit 0 merged by git
+09:42:04 #3554 run b3554-68641377210c.3: exit 0 merged by git
+09:42:06 #3916 run b3916-e78a0e5c227a.3: exit 0 
+09:42:06 #3693 run b3693-84299bf0421c.3: exit 0 
+09:42:07 #3703 run b3703-bbd25981137e.3: exit 0 
+09:42:08 #3656 run b3656-b3f15686271b.3: exit 0 already on main
+09:42:16 #3669 run b3669-e33eef00e29f.3: exit 0 merged by git
+09:42:16 #10373 run b10373-4f5b5baf442d.3: exit 0 
+09:42:17 #4145 run b4145-3d91c2d32065.3: exit 0 
+09:42:17 #4144 run b4144-51dde57185a6.3: exit 0 
+09:42:18 #4294 run b4294-cd5e75ac63c6.3: exit 0 
+09:42:22 #25102 run 46131645002.1: exit 0 REJECTED
+09:42:23 #25101 run 46131642276.1: exit 0 REJECTED
+09:42:30 #4131 run b4131-ae618a27aacd.3: exit 0 merged by git
+09:42:40 #4189 run b4189-06a10542bc59.3: exit 0 merged by git
+09:42:40 #10111 run b10111-36e6c7fea8ce.3: exit 0 merged by git
+09:42:47 #4253 run b4253-a3d0d2c7120e.3: exit 0 merged by git
+09:42:47 #10673 run b10673-88bad9ea2124.3: exit 0 merged by git
+09:42:47 #19452 run 46105432055.1: exit 0 merged by git
+09:42:47 #10107 run b10107-6777fe5da5bc.3: exit 0 already on main
+09:42:47 #16334 run b16334-2c2924091c30.3: exit 0 merged by git
+09:42:47 #17646 run b17646-e886101bebd0.3: exit 0 merged by git
+09:42:47 #10148 run b10148-629eec49a7b4.3: exit 0 merged by git
+09:42:47 #16336 run b16336-b7a6cd4e34ac.3: exit 0 merged by git
+09:42:47 #7858 run b7858-99ac2f8fe2be.3: exit 0 already on main
+09:42:47 #10454 run b10454-d155d3d0b0f1.3: exit 0 already on main
+09:42:47 #19453 run 46105469089.1: exit 0 merged by git
+09:42:59 #19462 run 46105534741.1: exit 0 merged by git
+09:42:59 #19456 run 46105525500.1: exit 0 merged by git
+09:42:59 #19461 run 46105533247.1: exit 0 merged by git
+09:42:59 #19459 run 46105531030.1: exit 0 merged by git
+09:42:59 #14546 run b14546-9c376054ada5.3: exit 0 merged by git
+09:42:59 #19457 run 46105524857.1: exit 0 merged by git
+09:42:59 #19460 run 46105531226.1: exit 0 merged by git
+09:42:59 #19458 run 46105527807.1: exit 0 merged by git
+09:42:59 #19455 run 46105507132.1: exit 0 merged by git
+09:42:59 #13383 run 46131520501.1: exit 0 merged by git
+09:43:00 #19464 run 46105543636.1: exit 0 merged by git
+09:43:00 #19454 run 46105488696.1: exit 0 merged by git
+09:43:08 #19470 run 46105592676.1: exit 0 merged by git
+09:43:08 #19466 run 46105560010.1: exit 0 merged by git
+09:43:08 #19473 run 46105609393.1: exit 0 merged by git
+09:43:08 #19468 run 46105568503.1: exit 0 merged by git
+09:43:08 #19476 run 46105629115.1: exit 0 merged by git
+09:43:08 #19472 run 46105607147.1: exit 0 merged by git
+09:43:08 #19465 run 46105554004.1: exit 0 merged by git
+09:43:08 #19463 run 46105538676.1: exit 0 merged by git
+09:43:08 #19467 run 46105566471.1: exit 0 merged by git
+09:43:08 #19471 run 46105602714.1: exit 0 merged by git
+09:43:08 #19469 run 46105577323.1: exit 0 merged by git
+09:43:08 #19475 run 46105627239.1: exit 0 merged by git
+09:43:11 #19478 run 46105644221.1: exit 0 merged by git
+09:43:16 #19480 run 46105652714.1: exit 0 merged by git
+09:43:19 #19483 run 46105660376.1: exit 0 merged by git
+09:43:22 #19484 run 46105672660.1: exit 0 merged by git
+09:43:27 #19487 run 46105685967.1: exit 0 merged by git
+09:43:27 #19485 run 46105678323.1: exit 0 merged by git
+09:43:31 #19488 run 46105700005.1: exit 0 merged by git
+09:43:36 #19489 run 46105701684.1: exit 0 merged by git
+09:43:42 #19492 run 46109414624.1: exit 0 merged by git
+09:43:42 #19490 run 46105704371.1: exit 0 merged by git
+09:43:42 #19494 run 46105746159.1: exit 0 merged by git
+09:43:47 #19497 run 46105759789.1: exit 0 merged by git
+09:43:47 #19495 run 46105751561.1: exit 0 already on main
+09:43:50 #19498 run 46105758444.1: exit 0 merged by git
+09:43:54 #19499 run 46105759114.1: exit 0 merged by git
+09:43:54 #19501 run 46105778834.1: exit 0 merged by git
+09:43:57 #19502 run 46105786468.1: exit 0 merged by git
+09:44:02 #19503 run 46105787454.1: exit 0 merged by git
+09:44:06 #19504 run 46105792935.1: exit 0 merged by git
+09:44:06 #19506 run 46105805614.1: exit 0 merged by git
+09:44:12 #19507 run b19507-92ceced6cfb4.3: exit 0 merged by git
+09:44:13 #19507 run 46130445715.1: exit 0 already on main
+09:44:14 #2465 run b2465-8fc02e587423.3: exit 0 
+09:44:15 #2532 run b2532-37b8292a706a.3: exit 0 
+09:44:16 #2330 run b2330-6330869d3c71.3: exit 0 
+09:44:16 #2890 run b2890-38aa80b955d2.3: exit 0 
+09:44:16 #2454 run b2454-afdef3b997cc.3: exit 0 
+09:44:16 #2725 run b2725-cd9ca242ee84.3: exit 0 
+09:44:16 #2565 run b2565-aeef265c6ad8.3: exit 0 
+09:44:16 #2665 run b2665-79706866cd4e.3: exit 0 
+09:44:16 #2616 run b2616-470885f27b9c.3: exit 0 
+09:44:17 #2824 run b2824-fa3acb2f1ed9.3: exit 0 
+09:44:17 #2618 run b2618-8f4e018daa2c.3: exit 0 
+09:44:17 #2718 run b2718-201914aa2ab5.3: exit 0 
+09:44:17 #2579 run b2579-b3454346a3f3.3: exit 0 
+09:44:17 #2598 run b2598-2d50129f203d.3: exit 0 
+09:44:17 #23480 run 46131659074.1: exit 0 REJECTED
+09:44:17 #2811 run b2811-a03b6c14435d.3: exit 0 
+09:44:17 #2564 run b2564-54d7ee08cd7b.3: exit 0 
+09:44:17 #2889 run b2889-fdc9df83330b.3: exit 0 
+09:44:17 #2771 run b2771-f2d378f642d5.3: exit 0 
+09:44:18 #2914 run b2914-a0343b1fead9.3: exit 0 
+09:44:18 #2909 run b2909-5f560b6260cf.3: exit 0 
+09:44:18 #2755 run b2755-a410b994aa37.3: exit 0 
+09:44:18 #2938 run b2938-4c6020b91110.3: exit 0 
+09:44:22 #2975 run b2975-0f19140e8b0f.3: exit 0 
+09:44:22 #19508 run 46105812589.1: exit 0 merged by git
+09:44:23 #2955 run b2955-11a6f7a03d3a.3: exit 0 
+09:44:23 #2977 run b2977-2c0240974d05.3: exit 0 
+09:44:26 #3033 run b3033-3bb610b5e1ff.3: exit 0 
+09:44:26 #3011 run b3011-906a7d6f6b28.3: exit 0 
+09:44:27 #3095 run b3095-796995a5528b.3: exit 0 
+09:44:27 #3206 run b3206-b8fb9412bc6e.3: exit 0 
+09:44:27 #3138 run b3138-0008b12e4a73.3: exit 0 
+09:44:27 #3184 run b3184-6bc557e51e12.3: exit 0 
+09:44:27 #3022 run b3022-e4aeb47dfd55.3: exit 0 
+09:44:27 #3114 run b3114-97a04c32b177.3: exit 0 
+09:44:27 #3224 run b3224-95dc70b16a1f.3: exit 0 
+09:44:27 #3080 run b3080-28ae80e8ce51.3: exit 0 
+09:44:27 #3034 run b3034-c7a9a64c1935.3: exit 0 
+09:44:27 #3161 run b3161-864a61e12a01.3: exit 0 
+09:44:28 #3280 run b3280-8c83fd858cc2.3: exit 0 
+09:44:28 #3323 run b3323-40980ca47de8.3: exit 0 
+09:44:28 #3217 run b3217-446cd6e97acc.3: exit 0 
+09:44:29 #3171 run b3171-cd0f9b8ca568.3: exit 0 
+09:44:30 #3451 run b3451-9409c3cc89d6.3: exit 0 
+09:44:30 #19510 run 46105819132.1: exit 0 merged by git
+09:44:30 #3337 run b3337-e49f8af4fdf8.3: exit 0 
+09:44:31 #3362 run b3362-6369124b8a8f.3: exit 0 
+09:44:31 #3342 run b3342-0073ff2d25c2.3: exit 0 
+09:44:37 #3733 run b3733-eabf402f365d.3: exit 0 
+09:44:37 #3769 run b3769-f7fa1bb31bf2.3: exit 0 
+09:44:37 #3916 run b3916-e78a0e5c227a.3: exit 0 
+09:44:38 #3693 run b3693-84299bf0421c.3: exit 0 
+09:44:38 #3644 run b3644-348b130ba530.3: exit 0 
+09:44:38 #10373 run b10373-4f5b5baf442d.3: exit 0 
+09:44:38 #4145 run b4145-3d91c2d32065.3: exit 0 
+09:44:38 #3647 run b3647-6523cf1592ff.3: exit 0 
+09:44:38 #3528 run b3528-e86855219137.3: exit 0 
+09:44:39 #3573 run b3573-a57cb2b0c994.3: exit 0 
+09:44:39 #4294 run b4294-cd5e75ac63c6.3: exit 0 
+09:44:40 #3456 run b3456-4b22472ffc80.3: exit 0 
+09:44:43 #3107 run b3107-fcdaf9a7ea55.3: exit 0 merged by git
+09:44:52 #3157 run b3157-3bfff2a5a5d7.3: exit 0 merged by git
+09:44:52 #3153 run b3153-8145eef316bc.3: exit 0 merged by git
+09:45:01 #19511 run 46105833577.1: exit 0 merged by git
+09:45:01 #19514 run 46105901089.1: exit 0 merged by git
+09:45:01 #13365 run 46131562980.1: exit 0 merged by git
+09:45:01 #19513 run 46105836132.1: exit 0 merged by git
+09:45:01 #3620 run b3620-f5a228d5e077.3: exit 0 already on main
+09:45:01 #3484 run b3484-508af61f1169.3: exit 0 merged by git
+09:45:01 #19512 run 46105837351.1: exit 0 merged by git
+09:45:07 #19530 run 46105962228.1: exit 0 merged by git
+09:45:07 #19515 run 46105874029.1: exit 0 merged by git
+09:45:07 #19517 run 46105885096.1: exit 0 merged by git
+09:45:07 #19526 run 46105943440.1: exit 0 merged by git
+09:45:07 #19529 run 46105955000.1: exit 0 merged by git
+09:45:07 #19535 run 46105990968.1: exit 0 merged by git
+09:45:07 #19518 run 46105893464.1: exit 0 merged by git
+09:45:07 #19521 run 46105900886.1: exit 0 merged by git
+09:45:07 #19525 run 46105942134.1: exit 0 merged by git
+09:45:07 #19534 run 46105982288.1: exit 0 merged by git
+09:45:07 #19527 run 46109010005.1: exit 0 merged by git
+09:45:07 #19522 run 46109207322.1: exit 0 merged by git
+09:45:07 #19519 run 46105894224.1: exit 0 merged by git
+09:45:07 #19524 run 46105933434.1: exit 0 merged by git
+09:45:07 #19523 run 46105920432.1: exit 0 merged by git
+09:45:07 #19520 run 46105895939.1: exit 0 merged by git
+09:45:07 #19532 run 46105977013.1: exit 0 merged by git
+09:45:14 #19536 run 46105997905.1: exit 0 merged by git
+09:45:18 #19537 run 46106015638.1: exit 0 merged by git
+09:45:21 #19538 run 46106016615.1: exit 0 merged by git
+09:45:26 #19539 run 46106016636.1: exit 0 merged by git
+09:45:26 #19540 run 46106023225.1: exit 0 merged by git
+09:45:29 #19541 run 46106024981.1: exit 0 merged by git
+09:45:33 #19542 run 46106037350.1: exit 0 merged by git
+09:45:33 #19543 run 46106045104.1: exit 0 merged by git
